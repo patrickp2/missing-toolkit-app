@@ -8,25 +8,23 @@
         <description>Appcast for Missing Toolkit.</description>
         <language>en</language>
         <item>
-            <title>Version 0.1.7</title>
-            <link>https://github.com/patrickp2/missing-toolkit-app/releases/tag/v0.1.7</link>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <title>Version 0.1.8</title>
+            <link>https://github.com/patrickp2/missing-toolkit-app/releases/tag/v0.1.8</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
             <description sparkle:format="markdown"><![CDATA[
-Version 0.1.7
+Version 0.1.8
 
-- Settings now groups related controls across all four tabs. Shortcut buttons line up in one column, and dictation prompts have more space.
-- On a MacBook’s built-in keyboard, choose Caps Lock, Right Option, or Right Command as your Hyper key in Settings → General. Hold it for Control–Option–Command shortcuts or tap it for Escape. Choose Off to restore its usual function.
-- Turn the microphone key remap (F5 → F19) on or off independently. Your regular dictation shortcut stays available.
-- If you enabled native shortcuts in 0.1.6, you’ll keep Caps Lock and the microphone key remap. Both are off by default for new users.
+- Dictation and subtitles now start with a general transcription prompt. Existing installations automatically replace the previous stock vocabulary list. Custom prompts and intentionally empty prompts stay as you set them.
+- In Settings → Dictation, you can add your own vocabulary or reset both prompts to the new defaults.
 
 Known issue: GIFs of detailed static scenes may still contain extra frames.
 ]]></description>
-            <pubDate>Tue, 29 Dec 2026 12:20:21 +0000</pubDate>
+            <pubDate>Tue, 29 Dec 2026 12:35:56 +0000</pubDate>
             <enclosure
-                url="https://github.com/patrickp2/missing-toolkit-app/releases/download/v0.1.7/Missing-Toolkit-0.1.7.dmg"
-                sparkle:edSignature="uIRvA/W1A5ZMfqTmRMXO5lRmP3Mk6Bdqm751VREsbzL7v575Y2aWatAdfce4tP5orcHFc8Bk5zKwEgH1vZDUAw=="
-                length="5579351"
+                url="https://github.com/patrickp2/missing-toolkit-app/releases/download/v0.1.8/Missing-Toolkit-0.1.8.dmg"
+                sparkle:edSignature="sYJlgA8rKsFnh+1f3an0fAMa2lGHNQ5lSySbKeIuggEZnqbSMeWls1qA5uxIenbi0Z1rfB3RtxJAruxgWG1NBA=="
+                length="5584327"
                 type="application/octet-stream" />
         </item>
     </channel>
