@@ -8,25 +8,25 @@
         <description>Appcast for Missing Toolkit.</description>
         <language>en</language>
         <item>
-            <title>Version 0.1.6</title>
-            <link>https://github.com/patrickp2/missing-toolkit-app/releases/tag/v0.1.6</link>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <title>Version 0.1.7</title>
+            <link>https://github.com/patrickp2/missing-toolkit-app/releases/tag/v0.1.7</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
             <description sparkle:format="markdown"><![CDATA[
-Version 0.1.6
+Version 0.1.7
 
-- MacBook users can enable native shortcuts in Settings → General. Hold Caps Lock for shortcuts, tap it for Escape, and press the microphone key for dictation. Quit Karabiner-Elements first if you use it. Accessibility access is required.
-- Use Caps Lock + Shift + a number to assign the current app to a slot, then Caps Lock + the number to switch to it.
-- Dictation uses the built-in microphone even when Bluetooth headphones connect. Groq dictation keeps the latest recording on your Mac for playback or deletion from the menu bar.
-- Draw freehand on screenshots, hold Shift to straighten lines and arrows, and use Command-Z and Command-Shift-Z to undo and redo edits. Short arrows keep a visible shaft, and tiny accidental shapes are discarded.
-- Export screen recordings as animated GIFs. Some detailed static scenes may produce larger files than expected.
-- Settings now load when first opened to reduce idle memory use.
+- Settings now groups related controls across all four tabs. Shortcut buttons line up in one column, and dictation prompts have more space.
+- On a MacBook’s built-in keyboard, choose Caps Lock, Right Option, or Right Command as your Hyper key in Settings → General. Hold it for Control–Option–Command shortcuts or tap it for Escape. Choose Off to restore its usual function.
+- Turn the microphone key remap (F5 → F19) on or off independently. Your regular dictation shortcut stays available.
+- If you enabled native shortcuts in 0.1.6, you’ll keep Caps Lock and the microphone key remap. Both are off by default for new users.
+
+Known issue: GIFs of detailed static scenes may still contain extra frames.
 ]]></description>
-            <pubDate>Tue, 29 Dec 2026 11:38:45 +0000</pubDate>
+            <pubDate>Tue, 29 Dec 2026 12:20:21 +0000</pubDate>
             <enclosure
-                url="https://github.com/patrickp2/missing-toolkit-app/releases/download/v0.1.6/Missing-Toolkit-0.1.6.dmg"
-                sparkle:edSignature="yRki2INKhmAn635MTdHAYuxpnm5Q+dPXsjjRlmE6F6xtrv0L6JDTX/BH4Ri/+9sTuOfUFQwpHVzRvuc5VmCXCQ=="
-                length="5571609"
+                url="https://github.com/patrickp2/missing-toolkit-app/releases/download/v0.1.7/Missing-Toolkit-0.1.7.dmg"
+                sparkle:edSignature="uIRvA/W1A5ZMfqTmRMXO5lRmP3Mk6Bdqm751VREsbzL7v575Y2aWatAdfce4tP5orcHFc8Bk5zKwEgH1vZDUAw=="
+                length="5579351"
                 type="application/octet-stream" />
         </item>
     </channel>
